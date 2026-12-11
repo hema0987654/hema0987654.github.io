@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Ibrahem Mahmoud | Backend Developer</title>
+<meta name="claude:search" content="A dark personal portfolio for a backend developer, built as a set of engineering case studies. Each project shows the system diagram, the request flow, the key technical decisions and a code excerpt, alongside the client-facing screens. Red and near-black poster styling with tall condensed headlines. It opens with a server boot log, and the portrait is first drawn from lines of code before a scan line renders the photo. Further down, each design decision lights the diagram parts it is about, experience reads as a git log, and a small terminal (the ` key) answers help, ls and contact. On a phone, a request-style dock at the bottom holds the navigation, the projects become cards that stack as you scroll, and the photo answers to tap and press-and-hold. After the photo renders, a scan line with an X-ray of the system runs down it, and the code peels off into the marks of the tools, which orbit by role, open a card when pressed, can be thrown, and later fly into the stack panel. Version 5 adds an isometric diagram of a typical backend that builds layer by layer as you scroll (PostgreSQL, Redis, a NestJS API, then the apps) and ends with requests travelling between the layers, plus an Inspect mode that outlines every section with its size and opens a DevTools-style panel with real network and timing data. Version 6 adds a running illustration under each case study that shows its key decision at work (a repeated payment webhook ignored, a double tap on Pay charged only once thanks to a row lock, a check-in refused outside the branch radius), a trace of the visit with each section as a timed span, and a work index whose rows open into their case like a portal. Version 7 splits the code portrait into three depth layers by brightness that turn in 3D with the mouse or the phone's tilt, drift on their own when left alone, and come apart as you scroll out of the hero. Version 9 adds a 3D server rack you fly into as you scroll, where each project is a server that slides out to show the modules on its board; headings whose letters flip up with depth and lean toward the middle of the screen; and a box of tool marks with real physics that can be grabbed, thrown and tipped by tilting a phone. Version 10 fills the case studies with real content: a live services platform, a practice shop API with hand-written SQL and transactions, and a client attendance app. Version 11 keeps all of that on a computer and gives phones a lighter cut: the rack is shorter, the 3D letters are thinner, the tool marks appear in the stack panel without flying in, and the architecture diagram is a still picture. Version 12 draws the server rack flat on phones and touch screens so every phone browser shows it, and shows it as a still picture with reduced motion. Version 13 fixes the phone view from real screenshots: screenshots fade in, code wraps, headings rise without the 3D flip, the architecture slabs carry level labels, and a fade sits under the floating bar. Version 14 tunes phones up to 760 pixels wide: the server rack becomes a list of server cards, content is always visible as you scroll, the hero word fits the screen with the status on its own line, code wraps at whole words, the menu is one round button, tap targets are at least 44 pixels and no text is smaller than 10 pixels. Version 15 adds the App Store and Google Play links for the services platform and how many people use the attendance app at once.">
+<meta name="description" content="Ibrahem Mahmoud, backend developer in Hurghada, Egypt. NestJS, PostgreSQL and payments: case studies of a live services platform with Stripe and Moyasar, a shop API with hand-written SQL and transactions, and a staff attendance app.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ibrahem Mahmoud | Backend Developer">
+<meta property="og:description" content="I build the part of the product nobody sees: APIs, database schemas, roles and permissions, payments and scheduled jobs.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="intro" id="intro" aria-hidden="true"><pre class="boot"></pre></div>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true"></span><span class="brand__name">IBRAHEM<span class="red">.</span></span></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#work" data-nav="work">Work</a>
+    <a href="#case-services" data-nav="case-services">Case studies</a>
+    <a href="#experience" data-nav="experience">Experience</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+  <a class="nav__cv" href="assets/Ibrahem-Mahmoud-CV.pdf">CV <span aria-hidden="true">↓</span></a>
+  <a class="nav__cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+</header>
+
+<main>
+
+<!-- ══ hero ══ -->
+<section class="hero" id="top">
+  <div class="hero__word" aria-hidden="true">BACKEND</div>
+
+  <div class="hero__left">
+    <p class="hero__status"><i class="dot"></i> Open to junior backend roles · Hurghada, Egypt · remote</p>
+    <h1 class="hero__name"><span class="l"><span>IBRAHEM</span></span><span class="l"><span>MAHMOUD<i class="hero__per" aria-hidden="true"></i></span></span></h1>
+    <p class="hero__role">Backend developer · NestJS · PostgreSQL · Payments</p>
+    <p class="hero__lede">I build the part of the product nobody sees: the API, the database schema, the roles and permissions, and the jobs that have to run at 9 AM without being asked.</p>
+    <div class="hero__ctas">
+      <a class="btn" href="#work">See the case studies <span aria-hidden="true">↓</span></a>
+      <a class="btn btn--ghost" href="https://github.com/hema0987654" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <figure class="hero__portrait">
+    <img src="assets/portrait.webp" alt="Ibrahem Mahmoud" width="1254" height="1254">
+  </figure>
+
+  <aside class="hero__right">
+    <div class="statuscard">
+      <p class="label">Currently</p>
+      <p class="statuscard__v">Backend developer at My Office and ALwatan Staff</p>
+      <span class="chip">Open to remote</span>
+    </div>
+    <dl class="nums">
+      <div class="num"><dt>03</dt><dd>backends built, from schema to deploy</dd></div>
+      <div class="num"><dt>02</dt><dd>payment gateways integrated, with refunds</dd></div>
+      <div class="num"><dt>01</dt><dd>app live on the App Store and Google Play</dd></div>
+    </dl>
+  </aside>
+</section>
+
+<!-- ══ work index ══ -->
+<section class="sec" id="work">
+  <p class="label sec__k">Selected work</p>
+  <h2 class="h2">WORK THAT<br>SHIPS<span class="red">.</span></h2>
+  <p class="sec__lede">Three systems, each written up the way I would explain it to the engineer taking it over: what had to be built, how it fits together, and the decisions that mattered.</p>
+
+  <ul class="index">
+    <li><a href="#case-services">
+      <span class="index__no">01</span>
+      <span class="index__t"><b>Services platform</b><span>Bookings, chat, wallet and two payment gateways behind a live mobile app</span></span>
+      <span class="index__m">Client · NestJS · Stripe · Moyasar</span>
+      <span class="index__go" aria-hidden="true">↓</span>
+    </a></li>
+    <li><a href="#case-shop">
+      <span class="index__no">02</span>
+      <span class="index__t"><b>ShopSphere</b><span>Shop API with hand-written SQL, transactions and row locks</span></span>
+      <span class="index__m">Practice · Express · PostgreSQL</span>
+      <span class="index__go" aria-hidden="true">↓</span>
+    </a></li>
+    <li><a href="#case-attendance">
+      <span class="index__no">03</span>
+      <span class="index__t"><b>Attendance system</b><span>Geofenced check-in, daily photo proof and branch reporting</span></span>
+      <span class="index__m">Client · Mobile + API</span>
+      <span class="index__go" aria-hidden="true">↓</span>
+    </a></li>
+  </ul>
+</section>
+
+<!-- ══ inside the rack: each project is a server you pull out as you scroll ══ -->
+<section class="sec rack" id="rack" aria-labelledby="rack-h">
+  <div class="rack__pin">
+    <div class="rack__copy">
+      <p class="label sec__k">Inside the rack</p>
+      <h2 class="h2" id="rack-h">THREE SYSTEMS,<br>ONE RACK<span class="red">.</span></h2>
+      <p class="sec__lede rack__lede">Each project is a server in the rack. Scroll to pull it out and see the modules on its board.</p>
+      <ol class="rack__units">
+        <li data-u="0"><span class="rack__id">SRV-01 · services-api</span><b>Services platform</b><span class="rack__mods">auth · offices · services · bookings · chat · wallet · ads, with Stripe, Moyasar, Firebase and Brevo</span><a class="rack__go" href="#case-services">Open the case study <span aria-hidden="true">↓</span></a></li>
+        <li data-u="1"><span class="rack__id">SRV-02 · shop-api</span><b>ShopSphere</b><span class="rack__mods">auth with OTP · products · cart · orders · payments · reviews · admin, in hand-written SQL</span><a class="rack__go" href="#case-shop">Open the case study <span aria-hidden="true">↓</span></a></li>
+        <li data-u="2"><span class="rack__id">SRV-03 · attendance-api</span><b>Attendance system</b><span class="rack__mods">check-in · branch radius · four photos · check-out · daily job · reports</span><a class="rack__go" href="#case-attendance">Open the case study <span aria-hidden="true">↓</span></a></li>
+      </ol>
+      <p class="rack__stat" aria-hidden="true"><i class="rack__dot"></i><span class="rack__cnt">0 / 3</span> servers checked</p>
+    </div>
+    <div class="rack__stage" aria-hidden="true"><div class="rack__cam"><div class="rack__world"></div></div></div>
+  </div>
+</section>
+
+<!-- ══ the shape I build: an isometric stack that builds itself as you scroll ══ -->
+<section class="sec arch" id="arch" aria-labelledby="arch-h">
+  <div class="arch__pin">
+    <div class="arch__copy">
+      <p class="label sec__k">How it fits together</p>
+      <h2 class="h2" id="arch-h">BUILT FROM<br>THE BOTTOM UP<span class="red">.</span></h2>
+      <p class="sec__lede arch__lede">Not one project: the layers most of my backends share, in the order I build them.</p>
+      <ol class="arch__steps">
+        <li data-step="0"><span class="arch__n">01</span><b>Data · PostgreSQL</b><span>The schema comes first: tables, relations and the rules the data has to keep. TypeORM or Drizzle carry it into the code.</span></li>
+        <li data-step="1"><span class="arch__n">02</span><b>Cache · Redis</b><span>A fast layer in front of the database for what is read again and again, or only needed for a short time.</span></li>
+        <li data-step="2"><span class="arch__n">03</span><b>API · NestJS</b><span>One module per domain, a permission guard on every route, and validation before anything touches the data. Webhooks and scheduled jobs live here too.</span></li>
+        <li data-step="3"><span class="arch__n">04</span><b>Apps · mobile and web</b><span>They talk to the API over REST with JWT, and live updates arrive over Socket.IO.</span></li>
+        <li data-step="4"><span class="arch__n">05</span><b>Running</b><span>Requests go down through the layers and answers come back up. The cache answers what it can, so the database does less.</span></li>
+      </ol>
+    </div>
+    <figure class="arch__fig">
+      <p class="arch__up" aria-hidden="true"><span>$ docker compose up</span><i data-svc="0">postgres</i><i data-svc="1">redis</i><i data-svc="2">api</i><i data-svc="3">app</i></p>
+      <svg class="arch__svg" viewBox="0 0 560 540" role="img" aria-label="Four layers stacked: PostgreSQL at the bottom, Redis above it, the NestJS API above that, and the mobile and web apps on top.">
+        <defs>
+          <linearGradient id="archL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1d27"/><stop offset="1" stop-color="#14141c"/></linearGradient>
+          <linearGradient id="archR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262632"/><stop offset="1" stop-color="#191922"/></linearGradient>
+        </defs>
+        <g class="arch__shadow"><ellipse cx="280" cy="510" rx="200" ry="22"/></g>
+        <g class="arch__layers"></g>
+        <g class="arch__pipes"></g>
+        <g class="arch__pk"></g>
+      </svg>
+      <figcaption class="arch__cap"><span class="arch__now">Data · PostgreSQL</span><span class="arch__cnt">1 / 4</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ══ case 01: services platform ══ -->
+<section class="sec case" id="case-services">
+  <header class="case__head">
+    <p class="label">Case study 01 · Client work · 2026</p>
+    <h2 class="h2 h2--case">BOOKINGS AND MONEY,<br><span class="red">BOTH DIRECTIONS.</span></h2>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Sole backend developer</dd></div>
+      <div><dt>Stack</dt><dd>NestJS · PostgreSQL · Socket.IO</dd></div>
+      <div><dt>Payments</dt><dd>Stripe · Moyasar · in-app wallet</dd></div>
+      <div><dt>Deploy</dt><dd>Railway</dd></div>
+    </dl>
+  </header>
+
+  <div class="case__grid">
+    <div class="case__body">
+      <h3>The problem</h3>
+      <p>A Saudi marketplace that connects service offices (real estate, law, engineering, tourism) with clients needed one backend behind its mobile app: offices and the services they offer, bookings and requests, chat between the two sides of a deal, and money that can move back out again when something is refunded.</p>
+
+      <h3>What I built</h3>
+      <p>The whole API, alone. JWT authentication with email OTP, office review and activation, ads, real-time chat over Socket.IO, push with Firebase, email with Brevo, and a wallet fed by Stripe and Moyasar payments with webhooks and refunds.</p>
+
+      <h3>Decisions that mattered</h3>
+      <ol class="decisions">
+        <li><b>Two gateways, one payment model.</b> Stripe and Moyasar sit behind one internal interface, so bookings never know which gateway took the money.</li>
+        <li><b>Webhooks are the source of truth.</b> A booking is marked paid only when the signed webhook arrives, and repeated webhooks are ignored, so a retry can never pay twice.</li>
+        <li><b>A ledger, not a balance column.</b> Every payment, refund and payout is a wallet entry, so any balance can be rebuilt and explained.</li>
+      </ol>
+
+      <h3>Results</h3>
+      <dl class="results">
+        <div><dt>120+</dt><dd>API endpoints, documented in Swagger</dd></div>
+        <div><dt>19</dt><dd>database tables, TypeORM on PostgreSQL</dd></div>
+        <div><dt>2</dt><dd>stores live: App Store and Google Play</dd></div>
+      </dl>
+      <p class="case__links"><a href="https://apps.apple.com/us/app/my-office/id6837246438" target="_blank" rel="noopener">My Office on the App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.maktabi.app" target="_blank" rel="noopener">My Office on Google Play ↗</a></p>
+    </div>
+
+    <div class="case__side">
+      <figure class="diagram" aria-label="System diagram">
+        <figcaption class="label">System</figcaption>
+        <div class="dg">
+          <div class="dg__row"><span class="node">Mobile app</span></div>
+          <div class="dg__arrow" aria-hidden="true">↓ REST + JWT · ↕ Socket.IO</div>
+          <div class="dg__row"><span class="node node--core">NestJS API<small>auth · offices · services · bookings · chat · wallet · ads</small></span></div>
+          <div class="dg__arrow" aria-hidden="true">↓</div>
+          <div class="dg__row dg__row--3">
+            <span class="node">PostgreSQL</span>
+            <span class="node">Stripe<small>webhooks</small></span>
+            <span class="node">Moyasar<small>webhooks</small></span>
+          </div>
+          <div class="dg__row dg__row--2">
+            <span class="node node--dim">Firebase push</span>
+            <span class="node node--dim">Brevo email</span>
+          </div>
+        </div>
+      </figure>
+
+      <figure class="code">
+        <figcaption class="label">Payment webhook <span class="code__note">simplified</span></figcaption>
+<pre><code><span class="k">@Post</span>(<span class="s">'webhooks/:gateway'</span>)
+<span class="k">async</span> handle(@Param(<span class="s">'gateway'</span>) gw, @Req() req) {
+  <span class="k">const</span> event = <span class="k">this</span>.gateways.get(gw).verify(req);
+  <span class="k">if</span> (<span class="k">await this</span>.events.seen(event.id)) <span class="k">return</span>;
+  <span class="k">await this</span>.db.transaction(<span class="k">async</span> (tx) =&gt; {
+    <span class="k">await</span> tx.bookings.markPaid(event.bookingId);
+    <span class="k">await</span> tx.wallet.credit(event.amount, event.id);
+  });
+}</code></pre>
+      </figure>
+
+      <figure class="shot">
+        <img src="assets/services-home.png" alt="Services platform app, home screen with client details hidden" loading="lazy">
+        <figcaption class="label">The app this API serves · client details hidden</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <figure class="run" data-run="services" aria-labelledby="run-services-t">
+    <div class="run__head"><p class="label">Decision, running · webhooks and the ledger</p><h3 class="run__t" id="run-services-t">A RETRY CAN NEVER PAY TWICE<span class="red">.</span></h3><button type="button" class="run__go" hidden><span aria-hidden="true">↻</span> Replay</button></div>
+    <div class="run__stage"><svg class="run__svg" role="img" aria-label="A booking request goes from the app to the API, a payment gateway confirms it by webhook, a repeated webhook is ignored, and every payment and refund is a wallet entry."></svg><div class="run__log" aria-hidden="true"></div></div>
+    <ol class="run__steps"><li><span class="run__i">01</span>The booking is created and waits for payment.</li><li><span class="run__i">02</span>The charge goes out through one gateway interface, Stripe or Moyasar.</li><li><span class="run__i">03</span>The signed webhook arrives: booking paid and a wallet entry written in one transaction.</li><li><span class="run__i">04</span>The gateway sends the same webhook again: already seen, so it is ignored.</li><li><span class="run__i">05</span>A refund is one more wallet entry, and the balance is rebuilt from the entries.</li></ol>
+    <p class="run__note">An illustration of how the decision behaves, not a recording. Ids and status codes are examples.</p>
+  </figure>
+</section>
+
+<!-- ══ case 02: shopsphere ══ -->
+<section class="sec case" id="case-shop">
+  <header class="case__head">
+    <p class="label">Case study 02 · Practice project · 2026</p>
+    <h2 class="h2 h2--case">TWO TAPS ON PAY,<br><span class="red">ONE CHARGE.</span></h2>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Solo, backend</dd></div>
+      <div><dt>Stack</dt><dd>Express · TypeScript · PostgreSQL</dd></div>
+      <div><dt>Data access</dt><dd>Hand-written SQL with pg, no ORM</dd></div>
+      <div><dt>Docs</dt><dd>Swagger (OpenAPI)</dd></div>
+    </dl>
+  </header>
+
+  <div class="case__grid">
+    <div class="case__body">
+      <h3>The problem</h3>
+      <p>An online shop backend where money and stock have to stay right: an order should never be half-written, and a customer who taps Pay twice should never be charged twice.</p>
+
+      <h3>What I built</h3>
+      <p>The whole API, without an ORM: sign-up held in a pending table until the email OTP is confirmed, products with images and stock, categories, cart, orders, payments, reviews with ratings, and an admin dashboard with best sellers and stale products.</p>
+
+      <h3>Decisions that mattered</h3>
+      <ol class="decisions">
+        <li><b>One order, one transaction.</b> The order, its payment row, the stock change, the order items and the cleared cart are written between one BEGIN and one COMMIT. If any step fails, ROLLBACK leaves nothing half-done.</li>
+        <li><b>Lock the row before charging.</b> Paying reads the payment with SELECT … FOR UPDATE, so a second tap waits for the first, then sees it already paid and stops.</li>
+        <li><b>SQL I can read.</b> Every query is written by hand with pg, so I know exactly what hits the database. Admin requests are logged with method, status and duration.</li>
+      </ol>
+
+      <h3>In numbers</h3>
+      <dl class="results">
+        <div><dt>40+</dt><dd>API endpoints, documented in Swagger</dd></div>
+        <div><dt>9</dt><dd>database tables, no ORM</dd></div>
+        <div><dt>3</dt><dd>flows wrapped in transactions: orders, payments, stock</dd></div>
+      </dl>
+      <p class="case__links"><a href="https://github.com/hema0987654/shopsphere" target="_blank" rel="noopener">Code on GitHub ↗</a></p>
+    </div>
+
+    <div class="case__side">
+      <figure class="diagram" aria-label="How a payment is taken">
+        <figcaption class="label">How a payment is taken</figcaption>
+        <ol class="flow">
+          <li><b>BEGIN</b><span>One database client, one transaction</span></li>
+          <li><b>SELECT … FOR UPDATE</b><span>The payment row is locked for this request</span></li>
+          <li><b>Gateway</b><span>Charge the amount stored on the order, not the one sent</span></li>
+          <li><b>COMMIT or ROLLBACK</b><span>Payment and order change together, or not at all</span></li>
+          <li><b>pg Pool</b><span>Client released back to the pool</span></li>
+        </ol>
+      </figure>
+
+      <figure class="code">
+        <figcaption class="label">Pay an order <span class="code__note">from the repo, shortened</span></figcaption>
+<pre><code><span class="k">const</span> client = <span class="k">await</span> db.connect();
+<span class="k">try</span> {
+  <span class="k">await</span> client.query(<span class="s">"BEGIN"</span>);
+  <span class="k">const</span> payment = <span class="k">await</span> PaymentQueries
+    .getPaymentByOrderIdForUpdate(client, orderId);
+  <span class="k">if</span> (payment.status === PaymentStatus.success)
+    <span class="k">throw new</span> AppError(<span class="s">"Payment has already been completed"</span>, 400);
+  <span class="k">const</span> ok = <span class="k">await</span> PaymentGateway.charge(amount, method);
+  <span class="k">await</span> PaymentQueries.updatePaymentStatus(orderId, ok ? <span class="s">"success"</span> : <span class="s">"failed"</span>, method, client);
+  <span class="k">if</span> (ok) <span class="k">await</span> OrderQueries.updateOrderStatus(orderId, OrderStatus.PAID, client);
+  <span class="k">await</span> client.query(<span class="s">"COMMIT"</span>);
+} <span class="k">catch</span> (err) {
+  <span class="k">await</span> client.query(<span class="s">"ROLLBACK"</span>);
+  <span class="k">throw</span> err;
+} <span class="k">finally</span> { client.release(); }</code></pre>
+      </figure>
+    </div>
+  </div>
+
+  <figure class="run" data-run="shop" aria-labelledby="run-shop-t">
+    <div class="run__head"><p class="label">Decision, running · a row lock</p><h3 class="run__t" id="run-shop-t">A DOUBLE TAP CAN ONLY CHARGE ONCE<span class="red">.</span></h3><button type="button" class="run__go" hidden><span aria-hidden="true">↻</span> Replay</button></div>
+    <div class="run__stage"><svg class="run__svg" role="img" aria-label="Two pay requests for the same order reach the API. The first starts a transaction and locks the payment row; the second waits. The first charges and commits; the second then finds the order already paid and rolls back."></svg><div class="run__log" aria-hidden="true"></div></div>
+    <ol class="run__steps"><li><span class="run__i">01</span>The first tap starts a transaction and locks the payment row.</li><li><span class="run__i">02</span>The second tap for the same order arrives and waits on the lock.</li><li><span class="run__i">03</span>The first charge goes through, the order is marked paid, and COMMIT releases the lock.</li><li><span class="run__i">04</span>The second tap reads the row: already paid, so 400 and ROLLBACK. No second charge.</li><li><span class="run__i">05</span>Placing an order works the same way: every row in one COMMIT, or none of them.</li></ol>
+    <p class="run__note">An illustration of how the decision behaves, not a recording. Ids are examples. The gateway in this project is simulated.</p>
+  </figure>
+</section>
+
+<!-- ══ case 03: attendance ══ -->
+<section class="sec case" id="case-attendance">
+  <header class="case__head">
+    <p class="label">Case study 03 · Client work · Sep 2026 –</p>
+    <h2 class="h2 h2--case">PROOF YOU WERE THERE,<br><span class="red">EVERY SHIFT.</span></h2>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Backend developer and project lead</dd></div>
+      <div><dt>Stack</dt><dd>NestJS · Drizzle · PostgreSQL</dd></div>
+      <div><dt>Users</dt><dd>Admins, branch managers, sellers</dd></div>
+      <div><dt>Platform</dt><dd>Android app + API, on the client's own server</dd></div>
+    </dl>
+  </header>
+
+  <div class="case__grid">
+    <div class="case__body">
+      <h3>The problem</h3>
+      <p>A retail business with several branches needed to know that sellers were really at their branch, on time, and doing the day's tasks, without a manager standing at the door.</p>
+
+      <h3>What I built</h3>
+      <p>The API behind the staff app: branches and their managers, seller accounts, check-in and check-out, lateness against each shift, four required photos a day before check-out, manager evaluations, and Excel and PDF reports. I also led the project: I worked with the client, turned feedback into requirements, tested releases, and ran deployment with Docker, GitHub Actions and Railway, including staging and the data migration.</p>
+
+      <h3>Decisions that mattered</h3>
+      <ol class="decisions">
+        <li><b>Location checked on the server.</b> A check-in counts only inside the branch's radius, and the server makes that call, not the phone. Mock locations and low-accuracy GPS are rejected.</li>
+        <li><b>Check-out is earned.</b> The API keeps check-out locked until the day's four photos are uploaded.</li>
+        <li><b>Reports build themselves.</b> A scheduled job closes each day and prepares the branch reports, so managers open them ready.</li>
+      </ol>
+
+      <h3>In numbers</h3>
+      <dl class="results">
+        <div><dt>3</dt><dd>roles: admin, branch manager, seller</dd></div>
+        <div><dt>2</dt><dd>report formats, Excel and PDF</dd></div>
+        <div><dt>30</dt><dd>people using it at the same time, at peak</dd></div>
+      </dl>
+    </div>
+
+    <div class="case__side">
+      <figure class="diagram" aria-label="A seller's day">
+        <figcaption class="label">A seller's day</figcaption>
+        <ol class="flow">
+          <li><b>Check in</b><span>Inside the branch radius, time compared with the shift</span></li>
+          <li><b>Four photos</b><span>Uploaded through the day</span></li>
+          <li><b>Check out</b><span>Unlocked once the photos are in</span></li>
+          <li><b>Daily job</b><span>Day closed, branch report prepared</span></li>
+        </ol>
+      </figure>
+      <div class="shots2">
+        <figure class="shot"><img src="assets/attendance-day.png" alt="Seller day screen with check-in time and locked check-out" loading="lazy"><figcaption class="label">Seller's day</figcaption></figure>
+        <figure class="shot"><img src="assets/attendance-admin.png" alt="Admin dashboard with branches, managers and attendance" loading="lazy"><figcaption class="label">Admin dashboard</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <figure class="run" data-run="attendance" aria-labelledby="run-attendance-t">
+    <div class="run__head"><p class="label">Decision, running · the server decides</p><h3 class="run__t" id="run-attendance-t">CHECK-IN COUNTS ONLY AT THE BRANCH<span class="red">.</span></h3><button type="button" class="run__go" hidden><span aria-hidden="true">↻</span> Replay</button></div>
+    <div class="run__stage"><svg class="run__svg" role="img" aria-label="A seller's check-in is refused outside the branch radius and accepted inside it; check-out unlocks after four photos; a daily job prepares the branch report."></svg><div class="run__log" aria-hidden="true"></div></div>
+    <ol class="run__steps"><li><span class="run__i">01</span>A check-in from outside the branch radius is refused by the server.</li><li><span class="run__i">02</span>Inside the radius it is accepted, and the time is compared with the shift.</li><li><span class="run__i">03</span>Check-out stays locked until the day's four photos are in.</li><li><span class="run__i">04</span>The four photos are uploaded and check-out unlocks.</li><li><span class="run__i">05</span>The daily job closes the day and prepares the branch report.</li></ol>
+    <p class="run__note">An illustration of how the decision behaves, not a recording. Ids and status codes are examples.</p>
+  </figure>
+</section>
+
+<!-- ══ experience ══ -->
+<section class="sec" id="experience">
+  <p class="label sec__k">Experience</p>
+  <h2 class="h2">ALWAYS BUILDING<br>SOMETHING<span class="red">.</span></h2>
+
+  <div class="traj">
+    <ul class="traj__list">
+      <li class="traj__row"><span class="traj__y">Aug 2026 –</span><span class="traj__body"><b>Backend developer, My Office</b><span>NestJS, TypeScript, PostgreSQL, Redis. The whole backend of a services platform live on the App Store and Google Play.</span></span></li>
+      <li class="traj__row"><span class="traj__y">Sep 2026 –</span><span class="traj__body"><b>Backend developer and project lead, ALwatan Staff</b><span>NestJS, Drizzle, PostgreSQL. The attendance app's backend, the client relationship, and the releases.</span></span></li>
+      
+      <li class="traj__row"><span class="traj__y">2022 – 2026</span><span class="traj__body"><b>B.Ed. Technology &amp; Information</b><span>South Valley University. Projects alongside: ShopSphere, Stockguard, Edu-Hub, nodejs-mvc-products.</span></span></li>
+    </ul>
+
+    <aside class="stack">
+      <p class="label">What I reach for</p>
+      <dl>
+        <div><dt>Core</dt><dd>NestJS · TypeScript · Node.js</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL · TypeORM · Drizzle · Redis</dd></div>
+        <div><dt>Delivery</dt><dd>Docker · GitHub Actions · Railway · Swagger</dd></div>
+        <div><dt>Integrations</dt><dd>Stripe · Moyasar · Socket.IO · Firebase · JWT</dd></div>
+      </dl>
+    </aside>
+  </div>
+  <figure class="pit" aria-labelledby="pit-cap">
+    <div class="pit__head"><p class="label">The toolbox, loose</p><p class="pit__hint" id="pit-cap">Every tool I use, with weight. Grab one and throw it, tap one to see where I used it, or tilt your phone.</p></div>
+    <div class="pit__box"><canvas class="pit__cv" aria-hidden="true"></canvas><p class="pit__tip" aria-live="polite"></p></div>
+  </figure>
+
+</section>
+
+<!-- ══ contact ══ -->
+<section class="sec sec--contact" id="contact">
+  <p class="label sec__k">Contact</p>
+  <div class="contact">
+    <div>
+      <h2 class="h2">LET'S BUILD<br>SOMETHING<span class="red">.</span></h2>
+      <p class="sec__lede">I'm looking for a junior backend role, or freelance work on the side. Tell me what you are building, what has to hold, and when you need it.</p>
+      <div class="hero__ctas">
+        <a class="btn" href="mailto:ibrihem22815809@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--ghost" href="assets/Ibrahem-Mahmoud-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <ul class="crow">
+      <li><span class="label">Email</span><span class="crow__v">ibrihem22815809@gmail.com</span><a href="mailto:ibrihem22815809@gmail.com" aria-label="Send an email">↗</a></li>
+      <li><span class="label">GitHub</span><span class="crow__v">github.com/hema0987654</span><a href="https://github.com/hema0987654" target="_blank" rel="noopener" aria-label="GitHub profile">↗</a></li>
+      <li><span class="label">LinkedIn</span><span class="crow__v">linkedin.com/in/ibrihem-mahmoud-28a21b284</span><a href="https://www.linkedin.com/in/ibrihem-mahmoud-28a21b284" target="_blank" rel="noopener" aria-label="LinkedIn profile">↗</a></li>
+      <li><span class="label">Where</span><span class="crow__v">Hurghada, Egypt · remote</span><span aria-hidden="true"></span></li>
+    </ul>
+  </div>
+  <footer class="foot"><span class="foot__name">IBRAHEM<span class="red">.</span></span><span class="label">Hurghada, Egypt · 2026</span></footer>
+</section>
+
+</main>
+<script src="assets/portrait-map.js"></script>
+<script src="assets/tools.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
