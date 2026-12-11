@@ -222,8 +222,7 @@
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
     items.forEach(function (el) { io.observe(el); });
 
-    /* on phones a scroll check backs the observer up, so nothing can stay hidden once it is on screen */
-    if (!LITE) return;
+    /* a scroll check backs the observer up everywhere: a fully clipped element (the wipe) reports no intersection in Chrome */
     var left = items.slice(), raf = 0;
     function check() {
       raf = 0;
