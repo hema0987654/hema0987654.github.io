@@ -6,10 +6,6 @@ COLOUR  near-black ground, white ink, one red accent (unchanged from v1)
 TYPE    Anton for headlines, Oswald for names, JetBrains Mono for small labels, system sans for reading
 */
 
-/* Your own font files from v1 load first when they sit in assets/; Google Fonts is the fallback. */
-@font-face { font-family: "AntonLocal"; src: url("assets/font0.woff2") format("woff2"); font-display: swap; }
-@font-face { font-family: "OswaldLocal"; src: url("assets/font1.woff2") format("woff2"); font-weight: 400 600; font-display: swap; }
-@font-face { font-family: "MonoLocal"; src: url("assets/font2.woff2") format("woff2"); font-weight: 400 500; font-display: swap; }
 
 :root {
   --bg: #0d0d13;
@@ -20,9 +16,9 @@ TYPE    Anton for headlines, Oswald for names, JetBrains Mono for small labels, 
   --red: #ff3f1c;
   --line: rgba(255,255,255,.12);
   --line-2: rgba(255,255,255,.06);
-  --disp: "AntonLocal", "Anton", Impact, sans-serif;
-  --sans: "OswaldLocal", "Oswald", "Helvetica Neue", Arial, sans-serif;
-  --mono: "MonoLocal", "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --disp: "Anton", Impact, sans-serif;
+  --sans: "Oswald", "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
   --body: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   --pad: clamp(16px, 4vw, 48px);
 }
