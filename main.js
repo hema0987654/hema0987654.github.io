@@ -669,9 +669,9 @@
 
   /* Work index: a preview card follows the pointer over each row (mouse and trackpad only) */
   var PEEK = {
-    "case-services": { route: "GET /case-studies/services", img: "assets/services-home.png" },
+    "case-services": { route: "GET /case-studies/services", img: "assets/services-home.webp" },
     "case-shop": { route: "GET /case-studies/shopsphere", code: ["await client.query(\"BEGIN\");", "const pay = await payments", "  .getByOrderIdForUpdate(client, id);", "if (pay.status === \"success\") throw 400;", "await client.query(\"COMMIT\");"] },
-    "case-attendance": { route: "GET /case-studies/attendance", img: "assets/attendance-day.png" }
+    "case-attendance": { route: "GET /case-studies/attendance", img: "assets/attendance-day.webp" }
   };
   function initIndexPeek() {
     var list = document.querySelector(".index");
